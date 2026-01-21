@@ -1,0 +1,22 @@
+# Dossiers de données (Dumps)
+dump_mongo/
+dump_postgres.sql
+
+# Environnement et secrets
+.env
+.env.*
+! .env.exemple
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+
+# Docker
+.docker/
+
+# Mac (optionnel mais recommandé)
+.DS_Store
